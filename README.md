@@ -83,7 +83,4 @@ java Main
 cd TASKNO3 ; javac *.java ; if ($?) { java Main }
 ```
 
-## Author
-
-* **Role:** Java Development Intern @ CodSoft
-* **Tags:** `#codsoft` `#javadevelopment` `#java` `#internship`
+THANK YOU :)
